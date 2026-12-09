@@ -1,12 +1,12 @@
-# Goldeh Moment
+# Golden Moment
 
 A dark Omarchy theme with near-black surfaces, gold text and accents, and warm landscape wallpapers.
 
 ## Install
 
 ```sh
-git clone https://github.com/afifalkafi/goldeh_moment.git ~/.config/omarchy/themes/goldeh_moment
-omarchy theme set goldeh_moment
+git clone https://github.com/afifalkafi/golden_moment.git ~/.config/omarchy/themes/golden_moment
+omarchy theme set golden_moment
 ```
 
 The first wallpaper is `amber-island.jpg`.
